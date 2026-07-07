@@ -1,0 +1,1757 @@
+{
+  "generatedAt": "2026-07-07T14:31:55.109162+00:00",
+  "sourceOriginalPackageDir": "F:\\Codex Documents\\FUJA-theme-v1-full34-repo\\outputs\\batch1-rework-package",
+  "optimizedSourceDir": "F:\\Codex Documents\\FUJA-theme-v1-full34-repo\\outputs\\batch1-rework-package-optimized-source-5mb",
+  "sourceFileCount": 520,
+  "coveredFileCount": 520,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "coveragePass": true,
+  "pngOptimization": "lossless PIL optimize=True; visual pixels unchanged, file hashes differ from original for optimized PNGs",
+  "optimizedPngCount": 268,
+  "optimizedPngs": [
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-live-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-live-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-static-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-static-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-live-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-live-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-static-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-static-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-live-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-live-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-static-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-static-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-live-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-live-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-static-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-static-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/capture-hardening-pixel-regression/diffs/company-distributor-mobile-outside-threshold01-diff.png",
+      "before": 15051,
+      "after": 15026
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/capture-hardening-pixel-regression/diffs/company-distributor-mobile-threshold01-diff.png",
+      "before": 26902,
+      "after": 22656
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/capture-hardening-pixel-regression/screenshots/company-distributor-mobile-live.png",
+      "before": 1071732,
+      "after": 1042916
+    },
+    {
+      "path": "diagnostics/distributor-mobile-fontwait-target-rerun-zero/capture-hardening-pixel-regression/screenshots/company-distributor-mobile-static.png",
+      "before": 1079020,
+      "after": 1050364
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-live-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-live-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-static-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-static-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-live-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-live-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-static-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-static-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-live-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-live-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-static-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-static-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-live-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-live-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-static-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-static-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/capture-hardening-pixel-regression/diffs/resources-downloads-desktop-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/capture-hardening-pixel-regression/diffs/resources-downloads-desktop-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/capture-hardening-pixel-regression/screenshots/resources-downloads-desktop-live.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/downloads-aa-target-rerun-zero/capture-hardening-pixel-regression/screenshots/resources-downloads-desktop-static.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-desktop-live-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-desktop-live-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-desktop-static-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-desktop-static-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-mobile-live-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-mobile-live-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-mobile-static-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/diffs/resources-downloads-mobile-static-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-desktop-live-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-desktop-live-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-desktop-static-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-desktop-static-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-mobile-live-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-mobile-live-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-mobile-static-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/aa-proof/screenshots/resources-downloads-mobile-static-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/capture-hardening-pixel-regression/diffs/machines-industrial-multi-head-mobile-outside-threshold01-diff.png",
+      "before": 17245,
+      "after": 16805
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/capture-hardening-pixel-regression/diffs/machines-industrial-multi-head-mobile-threshold01-diff.png",
+      "before": 28973,
+      "after": 24495
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/capture-hardening-pixel-regression/screenshots/machines-industrial-multi-head-mobile-live.png",
+      "before": 1202597,
+      "after": 1143992
+    },
+    {
+      "path": "diagnostics/industrial-mobile-target-rerun/capture-hardening-pixel-regression/screenshots/machines-industrial-multi-head-mobile-static.png",
+      "before": 1208385,
+      "after": 1148833
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-live-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-live-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-static-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-desktop-static-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-live-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-live-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-static-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/diffs/resources-downloads-mobile-static-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-live-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-live-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-static-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-desktop-static-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-live-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-live-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-static-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/aa-proof/screenshots/resources-downloads-mobile-static-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/capture-hardening-pixel-regression/diffs/support-setup-installation-mobile-outside-threshold01-diff.png",
+      "before": 12277,
+      "after": 12264
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/capture-hardening-pixel-regression/diffs/support-setup-installation-mobile-threshold01-diff.png",
+      "before": 12277,
+      "after": 12264
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/capture-hardening-pixel-regression/screenshots/support-setup-installation-mobile-live.png",
+      "before": 1293477,
+      "after": 1264864
+    },
+    {
+      "path": "diagnostics/support-setup-mobile-target-rerun-zero/capture-hardening-pixel-regression/screenshots/support-setup-installation-mobile-static.png",
+      "before": 1293477,
+      "after": 1264864
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-desktop-live-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-desktop-live-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-desktop-static-outside-threshold01-diff.png",
+      "before": 32437,
+      "after": 26816
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-desktop-static-threshold01-diff.png",
+      "before": 32437,
+      "after": 26816
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-mobile-live-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-mobile-live-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-mobile-static-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/diffs/resources-downloads-mobile-static-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-desktop-live-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-desktop-live-b.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-desktop-static-a.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-desktop-static-b.png",
+      "before": 457534,
+      "after": 444939
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-mobile-live-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-mobile-live-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-mobile-static-a.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "h-final-regression-v4/aa-proof/screenshots/resources-downloads-mobile-static-b.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/404-desktop-outside-threshold01-diff.png",
+      "before": 9522,
+      "after": 9510
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/404-desktop-threshold01-diff.png",
+      "before": 9522,
+      "after": 9510
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/404-mobile-outside-threshold01-diff.png",
+      "before": 4564,
+      "after": 4552
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/404-mobile-threshold01-diff.png",
+      "before": 4564,
+      "after": 4552
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/applications-hat-cap-embroidery-desktop-outside-threshold01-diff.png",
+      "before": 51420,
+      "after": 51345
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/applications-hat-cap-embroidery-desktop-threshold01-diff.png",
+      "before": 64494,
+      "after": 59858
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/applications-hat-cap-embroidery-mobile-outside-threshold01-diff.png",
+      "before": 19632,
+      "after": 19607
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/applications-hat-cap-embroidery-mobile-threshold01-diff.png",
+      "before": 31571,
+      "after": 27285
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-customer-stories-desktop-outside-threshold01-diff.png",
+      "before": 35790,
+      "after": 35740
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-customer-stories-desktop-threshold01-diff.png",
+      "before": 35790,
+      "after": 35740
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-customer-stories-mobile-outside-threshold01-diff.png",
+      "before": 16376,
+      "after": 16351
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-customer-stories-mobile-threshold01-diff.png",
+      "before": 16376,
+      "after": 16351
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-distributor-desktop-outside-threshold01-diff.png",
+      "before": 37187,
+      "after": 37124
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-distributor-desktop-threshold01-diff.png",
+      "before": 50368,
+      "after": 45646
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-distributor-mobile-outside-threshold01-diff.png",
+      "before": 15051,
+      "after": 15026
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-distributor-mobile-threshold01-diff.png",
+      "before": 26902,
+      "after": 22656
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-factory-desktop-outside-threshold01-diff.png",
+      "before": 53744,
+      "after": 53656
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-factory-desktop-threshold01-diff.png",
+      "before": 66934,
+      "after": 62152
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-factory-mobile-outside-threshold01-diff.png",
+      "before": 20630,
+      "after": 20593
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/company-factory-mobile-threshold01-diff.png",
+      "before": 32296,
+      "after": 28234
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/contact-desktop-outside-threshold01-diff.png",
+      "before": 26636,
+      "after": 26599
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/contact-desktop-threshold01-diff.png",
+      "before": 65858,
+      "after": 46415
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/contact-mobile-outside-threshold01-diff.png",
+      "before": 11868,
+      "after": 11856
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/contact-mobile-threshold01-diff.png",
+      "before": 39741,
+      "after": 26061
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/get-demo-desktop-outside-threshold01-diff.png",
+      "before": 31721,
+      "after": 30728
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/get-demo-desktop-threshold01-diff.png",
+      "before": 47213,
+      "after": 40182
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/get-demo-mobile-outside-threshold01-diff.png",
+      "before": 12337,
+      "after": 12098
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/get-demo-mobile-threshold01-diff.png",
+      "before": 26510,
+      "after": 21078
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-accessories-desktop-outside-threshold01-diff.png",
+      "before": 29128,
+      "after": 29079
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-accessories-desktop-threshold01-diff.png",
+      "before": 29128,
+      "after": 29079
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-accessories-mobile-outside-threshold01-diff.png",
+      "before": 13592,
+      "after": 13567
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-accessories-mobile-threshold01-diff.png",
+      "before": 13592,
+      "after": 13567
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-fj-1501cs-desktop-outside-threshold01-diff.png",
+      "before": 72143,
+      "after": 72043
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-fj-1501cs-desktop-threshold01-diff.png",
+      "before": 85286,
+      "after": 80535
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-fj-1501cs-mobile-outside-threshold01-diff.png",
+      "before": 27342,
+      "after": 27305
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-fj-1501cs-mobile-threshold01-diff.png",
+      "before": 39223,
+      "after": 34992
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-industrial-multi-head-desktop-outside-threshold01-diff.png",
+      "before": 35667,
+      "after": 35617
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-industrial-multi-head-desktop-threshold01-diff.png",
+      "before": 48824,
+      "after": 44105
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-industrial-multi-head-mobile-outside-threshold01-diff.png",
+      "before": 16064,
+      "after": 16040
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/machines-industrial-multi-head-mobile-threshold01-diff.png",
+      "before": 28068,
+      "after": 23730
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-downloads-desktop-outside-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-downloads-desktop-threshold01-diff.png",
+      "before": 19243,
+      "after": 19219
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-downloads-mobile-outside-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-downloads-mobile-threshold01-diff.png",
+      "before": 7974,
+      "after": 7962
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-free-designs-desktop-outside-threshold01-diff.png",
+      "before": 20550,
+      "after": 20525
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-free-designs-desktop-threshold01-diff.png",
+      "before": 20550,
+      "after": 20525
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-free-designs-mobile-outside-threshold01-diff.png",
+      "before": 8462,
+      "after": 8450
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/resources-free-designs-mobile-threshold01-diff.png",
+      "before": 8462,
+      "after": 8450
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-maintenance-care-desktop-outside-threshold01-diff.png",
+      "before": 24453,
+      "after": 24416
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-maintenance-care-desktop-threshold01-diff.png",
+      "before": 24453,
+      "after": 24416
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-maintenance-care-mobile-outside-threshold01-diff.png",
+      "before": 10353,
+      "after": 10340
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-maintenance-care-mobile-threshold01-diff.png",
+      "before": 10353,
+      "after": 10340
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-setup-installation-desktop-outside-threshold01-diff.png",
+      "before": 26777,
+      "after": 26740
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-setup-installation-desktop-threshold01-diff.png",
+      "before": 26777,
+      "after": 26740
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-setup-installation-mobile-outside-threshold01-diff.png",
+      "before": 12277,
+      "after": 12264
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-setup-installation-mobile-threshold01-diff.png",
+      "before": 12277,
+      "after": 12264
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-troubleshooting-desktop-outside-threshold01-diff.png",
+      "before": 26978,
+      "after": 26940
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-troubleshooting-desktop-threshold01-diff.png",
+      "before": 26978,
+      "after": 26940
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-troubleshooting-mobile-outside-threshold01-diff.png",
+      "before": 10459,
+      "after": 10447
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/diffs/support-troubleshooting-mobile-threshold01-diff.png",
+      "before": 10459,
+      "after": 10447
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/404-desktop-live.png",
+      "before": 301537,
+      "after": 286905
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/404-desktop-static.png",
+      "before": 301537,
+      "after": 286905
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/404-mobile-live.png",
+      "before": 189013,
+      "after": 186131
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/404-mobile-static.png",
+      "before": 189013,
+      "after": 186131
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/applications-hat-cap-embroidery-desktop-live.png",
+      "before": 3704877,
+      "after": 3534672
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/applications-hat-cap-embroidery-desktop-static.png",
+      "before": 3713798,
+      "after": 3544025
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/applications-hat-cap-embroidery-mobile-live.png",
+      "before": 1894671,
+      "after": 1854286
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/applications-hat-cap-embroidery-mobile-static.png",
+      "before": 1901874,
+      "after": 1860883
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-customer-stories-desktop-live.png",
+      "before": 3802374,
+      "after": 3674266
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-customer-stories-desktop-static.png",
+      "before": 3802374,
+      "after": 3674266
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-customer-stories-mobile-live.png",
+      "before": 2273552,
+      "after": 2213218
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-customer-stories-mobile-static.png",
+      "before": 2273552,
+      "after": 2213218
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-distributor-desktop-live.png",
+      "before": 2536755,
+      "after": 2444277
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-distributor-desktop-static.png",
+      "before": 2545795,
+      "after": 2453359
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-distributor-mobile-live.png",
+      "before": 1071732,
+      "after": 1042916
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-distributor-mobile-static.png",
+      "before": 1079020,
+      "after": 1050364
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-factory-desktop-live.png",
+      "before": 5480074,
+      "after": 5253227
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-factory-desktop-static.png",
+      "before": 5488937,
+      "after": 5261862
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-factory-mobile-live.png",
+      "before": 2664171,
+      "after": 2584529
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/company-factory-mobile-static.png",
+      "before": 2671570,
+      "after": 2591050
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/contact-desktop-live.png",
+      "before": 2271378,
+      "after": 2151078
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/contact-desktop-static.png",
+      "before": 2316312,
+      "after": 2185802
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/contact-mobile-live.png",
+      "before": 1071953,
+      "after": 1031023
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/contact-mobile-static.png",
+      "before": 1106087,
+      "after": 1049060
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/get-demo-desktop-live.png",
+      "before": 3216143,
+      "after": 3109841
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/get-demo-desktop-static.png",
+      "before": 3239370,
+      "after": 3126300
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/get-demo-mobile-live.png",
+      "before": 1312868,
+      "after": 1275944
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/get-demo-mobile-static.png",
+      "before": 1334104,
+      "after": 1301779
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-accessories-desktop-live.png",
+      "before": 2822028,
+      "after": 2702157
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-accessories-desktop-static.png",
+      "before": 2822028,
+      "after": 2702157
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-accessories-mobile-live.png",
+      "before": 1601750,
+      "after": 1548001
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-accessories-mobile-static.png",
+      "before": 1601750,
+      "after": 1548001
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-fj-1501cs-desktop-live.png",
+      "before": 5436692,
+      "after": 5285766
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-fj-1501cs-desktop-static.png",
+      "before": 5445736,
+      "after": 5294202
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-fj-1501cs-mobile-live.png",
+      "before": 2992238,
+      "after": 2952187
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-fj-1501cs-mobile-static.png",
+      "before": 2999686,
+      "after": 2959487
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-industrial-multi-head-desktop-live.png",
+      "before": 2034943,
+      "after": 1930575
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-industrial-multi-head-desktop-static.png",
+      "before": 2043732,
+      "after": 1939076
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-industrial-multi-head-mobile-live.png",
+      "before": 1202597,
+      "after": 1143992
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/machines-industrial-multi-head-mobile-static.png",
+      "before": 1210495,
+      "after": 1150846
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-downloads-desktop-live.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-downloads-desktop-static.png",
+      "before": 473171,
+      "after": 458489
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-downloads-mobile-live.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-downloads-mobile-static.png",
+      "before": 364506,
+      "after": 350450
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-free-designs-desktop-live.png",
+      "before": 1967672,
+      "after": 1917941
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-free-designs-desktop-static.png",
+      "before": 1967672,
+      "after": 1917941
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-free-designs-mobile-live.png",
+      "before": 806876,
+      "after": 794713
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/resources-free-designs-mobile-static.png",
+      "before": 806876,
+      "after": 794713
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-maintenance-care-desktop-live.png",
+      "before": 1697932,
+      "after": 1641744
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-maintenance-care-desktop-static.png",
+      "before": 1697932,
+      "after": 1641744
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-maintenance-care-mobile-live.png",
+      "before": 901055,
+      "after": 877684
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-maintenance-care-mobile-static.png",
+      "before": 901055,
+      "after": 877684
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-setup-installation-desktop-live.png",
+      "before": 1967195,
+      "after": 1893022
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-setup-installation-desktop-static.png",
+      "before": 1967195,
+      "after": 1893022
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-setup-installation-mobile-live.png",
+      "before": 1293477,
+      "after": 1264864
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-setup-installation-mobile-static.png",
+      "before": 1293477,
+      "after": 1264864
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-troubleshooting-desktop-live.png",
+      "before": 2728780,
+      "after": 2661214
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-troubleshooting-desktop-static.png",
+      "before": 2728780,
+      "after": 2661214
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-troubleshooting-mobile-live.png",
+      "before": 1131566,
+      "after": 1109805
+    },
+    {
+      "path": "h-final-regression-v4/capture-hardening-pixel-regression/screenshots/support-troubleshooting-mobile-static.png",
+      "before": 1131566,
+      "after": 1109805
+    },
+    {
+      "path": "h5-series-evidence/failure-commercial-multi-series.png",
+      "before": 1719416,
+      "after": 1645606
+    },
+    {
+      "path": "h5-series-evidence/failure-commercial-single-series.png",
+      "before": 1689593,
+      "after": 1607895
+    },
+    {
+      "path": "h5-series-evidence/failure-household-series.png",
+      "before": 1589247,
+      "after": 1505162
+    },
+    {
+      "path": "h5-series-evidence/failure-industrial-series.png",
+      "before": 1718891,
+      "after": 1644829
+    },
+    {
+      "path": "h5-series-evidence/success-commercial-multi-series.png",
+      "before": 189004,
+      "after": 185735
+    },
+    {
+      "path": "h5-series-evidence/success-commercial-single-series.png",
+      "before": 200364,
+      "after": 198377
+    },
+    {
+      "path": "h5-series-evidence/success-household-series.png",
+      "before": 200364,
+      "after": 198377
+    },
+    {
+      "path": "h5-series-evidence/success-industrial-series.png",
+      "before": 121655,
+      "after": 120720
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-message-desktop-empty.png",
+      "before": 169402,
+      "after": 157742
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-message-desktop-filled.png",
+      "before": 179557,
+      "after": 167658
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-message-mobile-empty.png",
+      "before": 50208,
+      "after": 49852
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-message-mobile-filled.png",
+      "before": 62842,
+      "after": 62500
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-quote-desktop-empty.png",
+      "before": 839314,
+      "after": 784306
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-quote-desktop-filled.png",
+      "before": 839314,
+      "after": 784306
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-quote-mobile-empty.png",
+      "before": 264366,
+      "after": 251031
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-quote-mobile-filled.png",
+      "before": 264366,
+      "after": 251031
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-request-desktop-empty.png",
+      "before": 839314,
+      "after": 784306
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-request-desktop-filled.png",
+      "before": 839314,
+      "after": 784306
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-request-mobile-empty.png",
+      "before": 264366,
+      "after": 251031
+    },
+    {
+      "path": "selected-state-evidence/screenshots/contact-request-mobile-filled.png",
+      "before": 264366,
+      "after": 251031
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-main-desktop-empty.png",
+      "before": 591980,
+      "after": 566031
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-main-desktop-filled.png",
+      "before": 599273,
+      "after": 572065
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-main-mobile-empty.png",
+      "before": 215848,
+      "after": 208801
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-main-mobile-filled.png",
+      "before": 218587,
+      "after": 211343
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-secondary-desktop-empty.png",
+      "before": 214866,
+      "after": 204563
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-secondary-desktop-filled.png",
+      "before": 221527,
+      "after": 210122
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-secondary-mobile-empty.png",
+      "before": 49690,
+      "after": 48931
+    },
+    {
+      "path": "selected-state-evidence/screenshots/demo-booking-secondary-mobile-filled.png",
+      "before": 58993,
+      "after": 57605
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-detailed-desktop-empty.png",
+      "before": 713755,
+      "after": 672147
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-detailed-desktop-filled.png",
+      "before": 713755,
+      "after": 672147
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-detailed-mobile-empty.png",
+      "before": 201865,
+      "after": 198077
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-detailed-mobile-filled.png",
+      "before": 201865,
+      "after": 198077
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-simple-popup-desktop-empty.png",
+      "before": 304612,
+      "after": 284323
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-simple-popup-desktop-filled.png",
+      "before": 85201,
+      "after": 81263
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-simple-popup-mobile-empty.png",
+      "before": 154035,
+      "after": 148505
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-contact-simple-popup-mobile-filled.png",
+      "before": 40842,
+      "after": 40609
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-detailed-desktop-empty.png",
+      "before": 744300,
+      "after": 699309
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-detailed-desktop-filled.png",
+      "before": 744300,
+      "after": 699309
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-detailed-mobile-empty.png",
+      "before": 213951,
+      "after": 204551
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-detailed-mobile-filled.png",
+      "before": 213951,
+      "after": 204551
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-popup-desktop-empty.png",
+      "before": 518825,
+      "after": 480633
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-popup-desktop-filled.png",
+      "before": 211373,
+      "after": 198548
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-popup-mobile-empty.png",
+      "before": 250063,
+      "after": 233824
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-popup-mobile-filled.png",
+      "before": 54326,
+      "after": 53532
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-series-desktop-empty.png",
+      "before": 90907,
+      "after": 88801
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-series-desktop-filled.png",
+      "before": 172359,
+      "after": 163500
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-series-mobile-empty.png",
+      "before": 28309,
+      "after": 27180
+    },
+    {
+      "path": "selected-state-evidence/screenshots/quote-inquiry-simple-series-mobile-filled.png",
+      "before": 54132,
+      "after": 52741
+    },
+    {
+      "path": "selected-state-evidence/screenshots/support-request-desktop-empty.png",
+      "before": 109449,
+      "after": 107259
+    },
+    {
+      "path": "selected-state-evidence/screenshots/support-request-desktop-filled.png",
+      "before": 114729,
+      "after": 112392
+    },
+    {
+      "path": "selected-state-evidence/screenshots/support-request-mobile-empty.png",
+      "before": 54240,
+      "after": 53857
+    },
+    {
+      "path": "selected-state-evidence/screenshots/support-request-mobile-filled.png",
+      "before": 61185,
+      "after": 60907
+    }
+  ],
+  "packages": [
+    {
+      "name": "batch1-rework-00-index-reports.zip",
+      "bytes": 20038,
+      "mb": 0.02,
+      "sha256": "4dc2306b6f20e18f99013da92f9a0f4d521e16991e575ab27d0f8eace121b310",
+      "fileCount": 13,
+      "rawBytes": 157722
+    },
+    {
+      "name": "batch1-rework-01-static-v5.2.zip",
+      "bytes": 1003606,
+      "mb": 0.96,
+      "sha256": "11404632435748a50c4ff1500f246781a1ee3b3a5d6c537aba8a232f96b82fa1",
+      "fileCount": 34,
+      "rawBytes": 2743809
+    },
+    {
+      "name": "batch1-rework-02-regression-data-aa-assets-01.zip",
+      "bytes": 4685876,
+      "mb": 4.47,
+      "sha256": "f8b5833973a8dfe0cb89d79ad0099fdb21f9f7e0537bd14f0065e8b51c8e634c",
+      "fileCount": 34,
+      "rawBytes": 4707850
+    },
+    {
+      "name": "batch1-rework-02-regression-data-aa-assets-02.zip",
+      "bytes": 3578651,
+      "mb": 3.41,
+      "sha256": "a145c9d29a3440a0b3205dc13aea5acb5b66e3e47c945336cb13e0864647240c",
+      "fileCount": 71,
+      "rawBytes": 4162646
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-01.zip",
+      "bytes": 3958674,
+      "mb": 3.78,
+      "sha256": "8c7ea9a9da5b09a34e8d25d0e3875e57f9bf53ea3e319f16be81d2100d24ee3a",
+      "fileCount": 12,
+      "rawBytes": 4168278
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-02.zip",
+      "bytes": 3473376,
+      "mb": 3.31,
+      "sha256": "3934de663e96a5411b832fa4ba8a26b942d8bea04c2ad375198ddebad3dc02a6",
+      "fileCount": 1,
+      "rawBytes": 3534672
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-03.zip",
+      "bytes": 3483056,
+      "mb": 3.32,
+      "sha256": "f36b48157cfb0446c78bf2cba1609be291e3849f76c5b5017389ae6343fac218",
+      "fileCount": 1,
+      "rawBytes": 3544025
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-04.zip",
+      "bytes": 3658089,
+      "mb": 3.49,
+      "sha256": "33449378a4fcecdb75f08972abfae3fc79c5b3ecf5da736547f29fa5c792410d",
+      "fileCount": 2,
+      "rawBytes": 3715169
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-05.zip",
+      "bytes": 3642178,
+      "mb": 3.47,
+      "sha256": "c64d9627c6feeded85ca061fdca0ce0fdc08cd4a6a7420a257195be06087db16",
+      "fileCount": 1,
+      "rawBytes": 3674266
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-06.zip",
+      "bytes": 3642183,
+      "mb": 3.47,
+      "sha256": "845702eb44b2b6fe607717db62cf8dd84d06280dac0bf11b89dfca2908b5f33e",
+      "fileCount": 1,
+      "rawBytes": 3674266
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-07.zip",
+      "bytes": 4393097,
+      "mb": 4.19,
+      "sha256": "a7b0a7a143d007dca98ad137d2eb31f64097afa418ca5a8c3e7dae219a8375fe",
+      "fileCount": 2,
+      "rawBytes": 4426436
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-08.zip",
+      "bytes": 2403263,
+      "mb": 2.29,
+      "sha256": "69072e7f9eaf5a47e093b08553ffa648d36f3f1d0323ca607f164e8e81f40c6d",
+      "fileCount": 1,
+      "rawBytes": 2444277
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-09.zip",
+      "bytes": 4457791,
+      "mb": 4.25,
+      "sha256": "6f82f5aaef6d994e00f1d22d2b6870d3bbf9d35d69dd0928bae0d6d2529af3d2",
+      "fileCount": 3,
+      "rawBytes": 4546639
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-10.zip",
+      "bytes": 5201921,
+      "mb": 4.96,
+      "sha256": "c9f1ca8666b811bd639f159c05cfc28d0ea8059bd843486cbddb7e026424d164",
+      "fileCount": 1,
+      "rawBytes": 5253227
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-11.zip",
+      "bytes": 5211018,
+      "mb": 4.97,
+      "sha256": "232bc7580fa90c87275e41447731550b5eeda44820e4fa719057f8a03d1dc6fd",
+      "fileCount": 1,
+      "rawBytes": 5261862
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-12.zip",
+      "bytes": 2563144,
+      "mb": 2.44,
+      "sha256": "5c7f01dcdf462cdaacdc7f93b4c71a8a149ce789b43e4c8dfd67fa0f802b391e",
+      "fileCount": 1,
+      "rawBytes": 2584529
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-13.zip",
+      "bytes": 4688348,
+      "mb": 4.47,
+      "sha256": "99065d9a29410345e27e689ad3c230574c661a0561da471d9cfea4ca3bf78ab0",
+      "fileCount": 2,
+      "rawBytes": 4742128
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-14.zip",
+      "bytes": 4202452,
+      "mb": 4.01,
+      "sha256": "bca01a417062b7871f7eaf001406ebaffa17c2f626c6797788d7cf0309613d7f",
+      "fileCount": 3,
+      "rawBytes": 4265885
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-15.zip",
+      "bytes": 3080210,
+      "mb": 2.94,
+      "sha256": "1ef9075cfc53dc99d99a0fa5bed81f58d642720997cfdcda7d2848dd1ed93d46",
+      "fileCount": 1,
+      "rawBytes": 3109841
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-16.zip",
+      "bytes": 4360454,
+      "mb": 4.16,
+      "sha256": "72cb4eee02d056a1b1ec1c6593eeb26833d9f7bc4d5e675ac3ed1035589c3b1c",
+      "fileCount": 2,
+      "rawBytes": 4402244
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-17.zip",
+      "bytes": 3961089,
+      "mb": 3.78,
+      "sha256": "2eea63f81f3999832c5d1ca564def73248a6a141d4ff00514b01caf470726a15",
+      "fileCount": 2,
+      "rawBytes": 4003936
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-18.zip",
+      "bytes": 4204553,
+      "mb": 4.01,
+      "sha256": "9ef37e924007f88991913a887ae0bb76cbc72f0da5fef7c7dd98fb6163e1f893",
+      "fileCount": 2,
+      "rawBytes": 4250158
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-19.zip",
+      "bytes": 1532673,
+      "mb": 1.46,
+      "sha256": "58addca6ccbc6073905d76f867c1a9bec9d27eb5e59c9d1605d89f80f9d21c98",
+      "fileCount": 1,
+      "rawBytes": 1548001
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-20.zip",
+      "bytes": 5207008,
+      "mb": 4.97,
+      "sha256": "4d17eb9c9ce0a6b28d8c74bb4de9d91114cb8847f932a449b065b9c60cf4aeb1",
+      "fileCount": 1,
+      "rawBytes": 5285766
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-21.zip",
+      "bytes": 5214937,
+      "mb": 4.97,
+      "sha256": "0dfaa0d39c23c4c6c924a394377d706628b0739406ab8045294814b6ec5836b1",
+      "fileCount": 1,
+      "rawBytes": 5294202
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-22.zip",
+      "bytes": 2916784,
+      "mb": 2.78,
+      "sha256": "3f4191f36d10d963e8b0681c5b98663b7d7f2ecbb0971c1017380f8645153b22",
+      "fileCount": 1,
+      "rawBytes": 2952187
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-23.zip",
+      "bytes": 2924122,
+      "mb": 2.79,
+      "sha256": "95d814d50ae719f1df8ec68abaa3fbd39814098c070f19666756baf0fdb75b36",
+      "fileCount": 1,
+      "rawBytes": 2959487
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-24.zip",
+      "bytes": 3781578,
+      "mb": 3.61,
+      "sha256": "8c6ba7d6a5150925c3b377e6554a825de21da2001e2401b2312485562fda4cdf",
+      "fileCount": 2,
+      "rawBytes": 3869651
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-25.zip",
+      "bytes": 3777244,
+      "mb": 3.6,
+      "sha256": "1ed18420350295964672a728b7f3b854386bb680b0d64c5a404623a9a9e4167a",
+      "fileCount": 6,
+      "rawBytes": 3912716
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-26.zip",
+      "bytes": 4570544,
+      "mb": 4.36,
+      "sha256": "cbc4659f1726cdd72be2dbdbdc8f4f1c8b5adee2b8b10f4e46fea89c89d6de57",
+      "fileCount": 3,
+      "rawBytes": 4630595
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-27.zip",
+      "bytes": 4014083,
+      "mb": 3.83,
+      "sha256": "3fddf3dcfb2d40323b9364656647aa20951b47346c32095b092a69cc0462f47e",
+      "fileCount": 3,
+      "rawBytes": 4078201
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-28.zip",
+      "bytes": 3589429,
+      "mb": 3.42,
+      "sha256": "9c4c8da7a73f5436e55d1d0a31d7aaee1909f7716c6ed5f4027f3f661b8f90db",
+      "fileCount": 3,
+      "rawBytes": 3648390
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-29.zip",
+      "bytes": 4355171,
+      "mb": 4.15,
+      "sha256": "b108ff4632a186ffdd74ea7f1a805f0e7aca7af318dea56249c8405cb2f93893",
+      "fileCount": 3,
+      "rawBytes": 4422750
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-30.zip",
+      "bytes": 2631700,
+      "mb": 2.51,
+      "sha256": "71fbf83521cace000623bcff3bd39c46ae14385c034387293e45985941625e3d",
+      "fileCount": 1,
+      "rawBytes": 2661214
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-31.zip",
+      "bytes": 3725369,
+      "mb": 3.55,
+      "sha256": "33f941b0a28af0e46374a57b4d644295064d6a6a30bbce19dd499ce189305ee0",
+      "fileCount": 2,
+      "rawBytes": 3771019
+    },
+    {
+      "name": "batch1-rework-03-regression-screenshots-32.zip",
+      "bytes": 1094256,
+      "mb": 1.04,
+      "sha256": "2a734773fc9bbdf5d5078218bbbfeeb3729c22984a7cd774a03f7edc99b167f7",
+      "fileCount": 1,
+      "rawBytes": 1109805
+    },
+    {
+      "name": "batch1-rework-04-regression-diffs-01.zip",
+      "bytes": 201841,
+      "mb": 0.19,
+      "sha256": "af746c7e1861606c0afdad17317e6c8ffac7e17d814b559b94cd4911cb555cb9",
+      "fileCount": 68,
+      "rawBytes": 1668688
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-01.zip",
+      "bytes": 3329180,
+      "mb": 3.17,
+      "sha256": "c12b1fb8ceda08a56c6ff4cdfd99965f7d3686f134f4bb2370cead49c40eda4b",
+      "fileCount": 22,
+      "rawBytes": 3616840
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-02.zip",
+      "bytes": 3930613,
+      "mb": 3.75,
+      "sha256": "0b50e19d0e2648f61f2b0523639bfcf077654ed5721c3b7fdac067f73e102881",
+      "fileCount": 17,
+      "rawBytes": 3997498
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-03.zip",
+      "bytes": 4101852,
+      "mb": 3.91,
+      "sha256": "fc95983b1d19baa58482621d0f021d1d02bf75111e41a83c844d230169110d8b",
+      "fileCount": 24,
+      "rawBytes": 4413285
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-04.zip",
+      "bytes": 4161041,
+      "mb": 3.97,
+      "sha256": "f1849f91a9b00554e9ccb1b692db74a0d2d648f46f60a7e66dc7fecd22cef5e5",
+      "fileCount": 30,
+      "rawBytes": 4441414
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-05.zip",
+      "bytes": 4633243,
+      "mb": 4.42,
+      "sha256": "8123a53b0311ca08a45843fe7cda8ac1bbd5b3e62e9758a8d3acee0a1c72885b",
+      "fileCount": 12,
+      "rawBytes": 4742991
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-06.zip",
+      "bytes": 4124431,
+      "mb": 3.93,
+      "sha256": "8991a30e3504de5fecae6a464f992b2b1be122b62775dd0f6d4df2e322cf9bb3",
+      "fileCount": 29,
+      "rawBytes": 4466788
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-07.zip",
+      "bytes": 4627113,
+      "mb": 4.41,
+      "sha256": "731195c257d2432a34e50957539483f8655a08d81af2ae6f86e14a5ababfc2cd",
+      "fileCount": 17,
+      "rawBytes": 4678607
+    },
+    {
+      "name": "batch1-rework-05-diagnostics-08.zip",
+      "bytes": 2803362,
+      "mb": 2.67,
+      "sha256": "e5336daf8e450288830ad246c63f104b1291c0e1140a35fedd76484a5caa4bf1",
+      "fileCount": 17,
+      "rawBytes": 2876552
+    },
+    {
+      "name": "batch1-rework-06-selected-state-01.zip",
+      "bytes": 4578919,
+      "mb": 4.37,
+      "sha256": "178ecafcd61df91dd3b15926c795d134529ca209cf1b77c6c6a66d4f53826ff9",
+      "fileCount": 17,
+      "rawBytes": 4668476
+    },
+    {
+      "name": "batch1-rework-06-selected-state-02.zip",
+      "bytes": 4347722,
+      "mb": 4.15,
+      "sha256": "16fc73c3b2d39f7ca2c7b2503a9e34bed44175472338231ac071ec4a86f4c372",
+      "fileCount": 16,
+      "rawBytes": 4374609
+    },
+    {
+      "name": "batch1-rework-06-selected-state-03.zip",
+      "bytes": 3423155,
+      "mb": 3.26,
+      "sha256": "05a28025f841ff6b84c48f17854929af30d8416f5b74f90661b553ed5936bf1b",
+      "fileCount": 21,
+      "rawBytes": 3639435
+    },
+    {
+      "name": "batch1-rework-07-h5-series-evidence-01.zip",
+      "bytes": 4648199,
+      "mb": 4.43,
+      "sha256": "7d80cac719c53697eaff487b0b133d6de52554b89589cf61b5197933fa975c70",
+      "fileCount": 3,
+      "rawBytes": 4758663
+    },
+    {
+      "name": "batch1-rework-07-h5-series-evidence-02.zip",
+      "bytes": 2251123,
+      "mb": 2.15,
+      "sha256": "227cb95892d3ef0a1096dad39f1a42b58cb0fd23fbfd004c6aa5276c70c8a69f",
+      "fileCount": 7,
+      "rawBytes": 2353729
+    }
+  ]
+}
